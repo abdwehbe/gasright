@@ -1,0 +1,16 @@
+C:\Users\Admin\Desktop\project csci370-library system\GasRight\GasRight\bin\Debug\GasRight.exe.config
+C:\Users\Admin\Desktop\project csci370-library system\GasRight\GasRight\bin\Debug\GasRight.exe
+C:\Users\Admin\Desktop\project csci370-library system\GasRight\GasRight\bin\Debug\GasRight.pdb
+C:\Users\Admin\Desktop\project csci370-library system\GasRight\GasRight\obj\Debug\GasRight.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\project csci370-library system\GasRight\GasRight\obj\Debug\GasRight.Login.resources
+C:\Users\Admin\Desktop\project csci370-library system\GasRight\GasRight\obj\Debug\GasRight.Properties.Resources.resources
+C:\Users\Admin\Desktop\project csci370-library system\GasRight\GasRight\obj\Debug\GasRight.csproj.GenerateResource.cache
+C:\Users\Admin\Desktop\project csci370-library system\GasRight\GasRight\obj\Debug\GasRight.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\project csci370-library system\GasRight\GasRight\obj\Debug\GasRight.exe
+C:\Users\Admin\Desktop\project csci370-library system\GasRight\GasRight\obj\Debug\GasRight.pdb
+C:\Users\Admin\Desktop\project csci370-library system\GasRight\GasRight\obj\Debug\GasRight.Form1.resources
+C:\Users\Admin\Desktop\project csci370-library system\GasRight\GasRight\obj\Debug\GasRight.Form2.resources
+C:\Users\Admin\Desktop\project csci370-library system\GasRight\GasRight\obj\Debug\GasRight.MainMenu.resources
+C:\Users\Admin\Desktop\project csci370-library system\GasRight\GasRight\obj\Debug\GasRight.AddCustomerForm.resources
+C:\Users\Admin\Desktop\project csci370-library system\GasRight\GasRight\obj\Debug\GasRight.VerifyCustomerForm.resources
+C:\Users\Admin\Desktop\project csci370-library system\GasRight\GasRight\obj\Debug\GasRight.GasFillForm.resources
